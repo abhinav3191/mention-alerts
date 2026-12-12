@@ -1,0 +1,14 @@
+{
+  "name": "mention-alerts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal brand-mention alert service: boolean keyword alerts, multi-source search, prioritized email digests.",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "check": "node --env-file-if-exists=.env src/cli.js check",
+    "digest": "node --env-file-if-exists=.env src/cli.js digest",
+    "test": "node --test \"test/*.test.js\""
+  }
+}
